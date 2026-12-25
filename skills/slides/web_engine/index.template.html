@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="editorial_ink">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beatdeck Presentation</title>
+  <link rel="stylesheet" href="./beatdeck.css">
+</head>
+<body>
+  <div class="bd-viewport">
+    <main class="bd-stage" role="region" aria-label="Presentation Stage">
+      <!--
+        Beatdeck Web Engine Stage (1920x1080)
+        Option A (Data-driven): Leave .bd-stage empty and define window.BEATDECK_DATA.scenes in ./deck.js.
+        Option B (Inline HTML): Place <section class="bd-scene"> blocks directly here; ./deck.js still supplies theme/title/notes.
+
+        Example inline scene:
+        <section class="bd-scene is-cover" data-scene="1" data-title="Presentation Title">
+          <div class="bd-header">
+            <span class="bd-kicker">SECTION KICKER</span>
+            <h1 class="bd-action-title">Action Title Goes Here</h1>
+            <p class="bd-subtitle">Subtitle or framing statement</p>
+          </div>
+          <aside class="bd-notes">Speaker notes for Scene 1.</aside>
+        </section>
+      -->
+    </main>
+  </div>
+
+  <!-- 100% offline deck payload and engine runtime -->
+  <script src="./deck.js"></script>
+  <script src="./beatdeck.js"></script>
+</body>
+</html>

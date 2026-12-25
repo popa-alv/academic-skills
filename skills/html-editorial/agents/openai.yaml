@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML editorial"
+  short_description: "Diseño HTML claro, sobrio y adaptado al contenido"
+  default_prompt: "Usa $html-editorial para diseñar este HTML con una jerarquía clara, una paleta propia del tema y sin distracciones."

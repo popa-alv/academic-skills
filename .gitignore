@@ -1,0 +1,16 @@
+# Local runtime, third-party vendored engines, and scratch artifacts
+/.local/
+/tmp/
+.tmp_manifests/
+
+# Windows NTFS junction (source of truth is /skills/)
+/.agents/skills
+
+# Python bytecode / caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
