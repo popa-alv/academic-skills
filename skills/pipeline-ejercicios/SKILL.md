@@ -5,7 +5,7 @@ description: "Orquesta la resolución de ejercicios en 3 fases (Fases 1–2 en e
 
 # Pipeline de Resolución de Ejercicios en 3 Fases (`pipeline-ejercicios`)
 
-Estandariza la resolución de hojas de problemas de cualquier asignatura de `UNI` con **máxima calidad, cero relectura de apuntes y mínimo gasto de tokens**, operando en **Modo A (Orquestado hasta Fase 2 + `HANDOFF` a Fase 3)** por defecto o en **Modo B (Reserva Manual en 3 chats)**. En ambos modos, la **Fase 3** se ejecuta **siempre en un chat nuevo separado del orquestador** mediante `HANDOFF` para garantizar la máxima calidad tipográfica y visual en el PDF generado.
+Estandariza la resolución de hojas de problemas de cualquier asignatura con **máxima calidad, cero relectura de apuntes y mínimo gasto de tokens**, operando en **Modo A (Orquestado hasta Fase 2 + `HANDOFF` a Fase 3)** por defecto o en **Modo B (Reserva Manual en 3 chats)**. En ambos modos, la **Fase 3** se ejecuta **siempre en un chat nuevo separado del orquestador** mediante `HANDOFF` para garantizar la máxima calidad tipográfica y visual en el PDF generado.
 
 ---
 

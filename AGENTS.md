@@ -1,4 +1,4 @@
-# Reglas Generales de Agente - Espacio de Trabajo UNI
+# Reglas Generales de Agente - Espacio de Trabajo Académico
 
 Este espacio de trabajo engloba todos los cursos y asignaturas universitarias. Sigue el estándar `.agents/skills` (sincronizado mediante unión nativa a `skills/`) para registrar habilidades, procedimientos y guías transversales a todos los proyectos y asignaturas.
 

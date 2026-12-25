@@ -168,7 +168,7 @@ Al crear o actualizar `Apuntes Acumulados.md` según el `implementation_plan.md`
 #### 3. El Método Unitario («Super-Tabla» de Resolución por Bloque)
 Cada bloque práctico se articula en torno a un **algoritmo único, conectado y repetible**:
 - **Paso 0 (Checklist de preparación y filtrado)**: Cómo limpiar datos del enunciado, qué datos son distractores o «no aplican», y qué cálculos previos hacer antes de empezar.
-- **La Super-Tabla / Algoritmo Maestro**: Una tabla o secuencia fija de filas y columnas con las fórmulas algebraicas y el razonamiento de cada paso. Si existen variantes del modelo o ampliaciones de nuevos temas (ej. *Full Cost vs. Direct Cost vs. Imputación Racional*, *PMP vs. FIFO*, *Corto Plazo vs. Largo Plazo*, *Economía Cerrada vs. Abierta*), ponlas **en columnas paralelas dentro de la misma Super-Tabla** para ver de un vistazo qué fila cambia y qué fila permanece igual.
+- **La Super-Tabla / Algoritmo Maestro**: Una tabla o secuencia fija de filas y columnas con las fórmulas algebraicas y el razonamiento de cada paso. Si existen variantes del modelo o ampliaciones de nuevos temas (ej. *Corto Plazo vs. Largo Plazo*, *Régimen estacionario vs. transitorio*, *Iterativo vs. recursivo*, *Caso simple vs. general*), ponlas **en columnas paralelas dentro de la misma Super-Tabla** para ver de un vistazo qué fila cambia y qué fila permanece igual.
 - **Chuleta de Consulta Rápida**: Una tabla directa de `«Si la pregunta del examen pide X...» -> «Mira la fila / fórmula Y»`.
 
 #### 4. Prohibido Acumular Listas de Ejercicios: «1 Ejemplo Maestro por Tabla + Reglas de Oro»
@@ -181,12 +181,10 @@ Adapta las columnas y conexiones de cada «Super-Tabla» al tipo de asignatura:
 
 | Tipo de Asignatura | Estructura recomendada del Método Unitario («Super-Tabla») y Conexión entre Temas |
 |---|---|
-| **Contabilidad de Gestión / Costes** | **Paso 0 (Flujos físicos y PMP/FIFO)** $\rightarrow$ **Super-Tabla Matricial de Costes y PyG** (columnas por sistema de costes unificando temas conectados) $\rightarrow$ **Pie de Tesorería y Preguntas Derivadas** (Precio mínimo, Punto Muerto, Pedidos/Procesos). |
-| **Contabilidad Financiera** | **Paso 0 (Calificación del activo/pasivo y cuadro financiero)** $\rightarrow$ **Super-Tabla de Ciclo Contable**: Columna 1 (*Reconocimiento Inicial*), Columna 2 (*Valoración Posterior / Devengo de intereses y amortización al cierre*), Columna 3 (*Baja / Deterioro / Reclasificación*) + **Impacto conectado en Balance y PyG**. |
-| **Macroeconomía / Microeconomía** | **Paso 0 (Ecuaciones estructurales y variables exógenas/endógenas)** $\rightarrow$ **Super-Tabla del Modelo**: (1) *Condición de equilibrio por mercado*, (2) *Expresión analítica del equilibrio y multiplicadores*, (3) *Tabla de Perturbaciones / Políticas* ($\Delta$ variable exógena $\rightarrow$ cadena causal con flechas $\uparrow\downarrow$ $\rightarrow$ efecto final en variables clave y gráfico, conectando corto, medio y largo plazo). |
-| **Finanzas / Valoración / Estadística** | **Paso 0 (Identificación de distribución / estructura temporal de flujos)** $\rightarrow$ **Super-Tabla de Decisión**: Condición de aplicación $\rightarrow$ Fórmula maestra y parámetros $\rightarrow$ Ajuste por riesgo/impuestos/inflación $\rightarrow$ Criterio de aceptación/rechazo. |
-| **Informática / Algoritmos / Sistemas** | **Paso 0 (Precondiciones, representación y límites)** $\rightarrow$ **Super-Tabla de Ejecución** (estado, operación, invariante y coste por paso, con columnas por variante) $\rightarrow$ **Traza Maestra y Verificación** (casos límite, corrección y complejidad, conectando estructuras y algoritmos). |
-| **Física / Química / Ingeniería** | **Paso 0 (Sistema, unidades y condiciones de contorno)** $\rightarrow$ **Super-Tabla de Leyes y Balances** (hipótesis, ecuación de conservación, constitución y resolución, con columnas por régimen) $\rightarrow$ **Comprobación Física** (dimensiones, signos, límites y efecto de parámetros, conectando modelos y fenómenos). |
+| **Contabilidad** | **Paso 0 (Clasificación de cuentas, flujos y criterios de valoración)** $\rightarrow$ **Super-Tabla Contable** (columnas por fase del ciclo o sistema de costes unificando temas conectados) $\rightarrow$ **Impacto en Estados Financieros y Comprobaciones** (cuadre patrimonial, resultado y preguntas derivadas). |
+| **Economía y Finanzas** | **Paso 0 (Ecuaciones estructurales, variables exógenas/endógenas o flujos temporales)** $\rightarrow$ **Super-Tabla del Modelo** (condición de equilibrio o fórmula maestra, parámetros y tabla de perturbaciones $\Delta$ variable $\rightarrow$ cadena causal $\uparrow\downarrow$ $\rightarrow$ efecto final) $\rightarrow$ **Criterios de Decisión y Comparación de Regímenes** (corto, medio y largo plazo). |
+| **Física, Matemáticas e Ingeniería** | **Paso 0 (Sistema, hipótesis, unidades y condiciones de contorno/dominio)** $\rightarrow$ **Super-Tabla de Leyes, Teoremas y Balances** (ecuación madre, hipótesis de validez y resolución por caso o régimen) $\rightarrow$ **Verificación** (dimensiones, signos, casos límite y sensibilidad a parámetros). |
+| **Informática, Algoritmos y Sistemas** | **Paso 0 (Precondiciones, representación y límites)** $\rightarrow$ **Super-Tabla de Ejecución** (estado, operación, invariante y coste por paso, con columnas por variante) $\rightarrow$ **Traza Maestra y Verificación** (casos límite, corrección y complejidad, conectando estructuras y algoritmos). |
 
 #### 6. Bloque de Persistencia y Plantilla de Expansión al Final del `.md`
 Todo archivo `Apuntes Acumulados.md` debe cerrar (y mantener actualizado tras cada Fase 2) con:
@@ -201,7 +199,7 @@ Todo archivo `Apuntes Acumulados.md` debe cerrar (y mantener actualizado tras ca
 Carga [`references/extensiones_e3_e5_e6.md`](references/extensiones_e3_e5_e6.md) **únicamente bajo demanda** cuando se active alguno de estos flujos:
 - **Extensión E3 (Cobertura de Exámenes)**: Si la Fase 1 autorizó exámenes en el `HANDOFF`, prepara copia fija con SHA-256 en el manifiesto y evalúa cobertura en solo lectura (`Cubierta / Parcial / Laguna / Fuera de alcance`); si la lista está vacía, omítela declarándolo expresamente.
 - **Extensión E5 (Puente opcional a PDF con /pdf Modalidad C)**: Al entregar el documento, ofrece compilar a PDF editorial con `pdf` Modalidad C; solo si el usuario acepta, genera su `HANDOFF` (para subagente eficiente en Modo A o chat nuevo en Modo B).
-- **Extensión E6 (Simuladores Interactivos)**: Actívalo solo si el usuario pide expresamente un simulador o exploración interactiva (`generative_ui` o HTML autocontenido con leyenda obligatoria; plantilla local en `assets/simulador_punto_muerto.html` referenciada desde `references/extensiones_e3_e5_e6.md`).
+- **Extensión E6 (Simuladores Interactivos)**: Actívalo solo si el usuario pide expresamente un simulador o exploración interactiva (`generative_ui` o HTML autocontenido con leyenda obligatoria).
 
 ---
 

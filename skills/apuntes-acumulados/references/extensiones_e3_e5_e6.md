@@ -56,7 +56,7 @@ Activa esta extensión **solo cuando el usuario pida expresamente un simulador o
 
 ### Plantilla de Inicio de E6
 
-Solo tras una petición expresa de simulador, lee o copia [la plantilla local de punto muerto](../assets/simulador_punto_muerto.html). Es un ejemplo sintético para `CF`, `p` y `CVu`: adapta símbolos, datos y supuestos al material autorizado. Esta skill dispone de su propia copia para mantener el aislamiento de contexto.
+Solo tras una petición expresa de simulador, fija antes el contrato mínimo del modelo con este esquema y genera el HTML autocontenido (o widget `generative_ui`) adaptado al material autorizado:
 
 ```text
 SIMULADOR SOLICITADO
